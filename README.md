@@ -121,6 +121,8 @@ app/src/main/java/com/galaxy/powermanager/
 **Camsung의 소스 코드는 복사하지 않았습니다**. 따라서 GPL-3.0 의무는 발생하지 않는 것으로 판단했습니다.
 아이콘 path 데이터는 Material Symbols(Apache-2.0)를 사용했습니다.
 
+이 프로젝트는 [MIT License](LICENSE)로 배포합니다.
+
 ## 관련 문서
 
 - [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) — 테스트 결과
