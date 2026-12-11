@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">뒤로</string>
+    <string name="nav_advanced">고급</string>
+    <string name="dismiss">닫기</string>
+    <string name="unknown">알 수 없음</string>
+    <string name="value_not_set">(설정 없음)</string>
+    <string name="cannot_open">이 기기에서 해당 화면을 열 수 없습니다.</string>
+    <string name="copied">클립보드에 복사했습니다</string>
+
+    <string name="permission_status">권한 상태</string>
+    <string name="permission_granted">WRITE_SECURE_SETTINGS 권한 있음</string>
+    <string name="permission_missing">WRITE_SECURE_SETTINGS 권한 없음</string>
+    <string name="permission_missing_hint">값은 읽을 수 있지만, 변경하려면 PC(ADB) 또는 Shizuku로 한 번 권한을 부여해야 합니다.</string>
+    <string name="open_permission_screen">권한 설정</string>
+
+    <string name="current_profile">현재 전원 프로파일</string>
+    <string name="profile_original">원래 설정</string>
+    <string name="profile_power_saving">사용자 절전</string>
+    <string name="profile_custom">사용자 지정</string>
+    <string name="profile_help">프로파일은 실제 시스템 값을 기준으로 판별합니다. 원래 설정은 처음 변경하기 전에 저장한 값으로 복원하고, 사용자 지정은 마지막으로 개별 선택한 상태를 적용합니다.</string>
+
+    <string name="setting_cpu_title">CPU 성능 제한</string>
+    <string name="setting_cpu_desc">One UI 절전 모드의 \"CPU 속도 제한\" 옵션이 사용하는 것으로 알려진 값을 기록합니다. 실제 효과는 펌웨어에 따라 다릅니다.</string>
+    <string name="setting_bgdata_title">백그라운드 데이터 유지</string>
+    <string name="setting_bgdata_desc">절전 모드에서 백그라운드 데이터 차단 여부를 제어하는 것으로 알려진 값을 기록합니다. 실제 효과는 펌웨어에 따라 다릅니다.</string>
+    <string name="raw_value_line">Raw 값 (global/%1$s): %2$s</string>
+    <string name="enabled_value_line">켰을 때 값: %1$s</string>
+    <string name="read_error">읽기 실패: %1$s</string>
+
+    <string name="apply_all">모두 적용</string>
+    <string name="restore_original">원래 설정 복원</string>
+    <string name="last_result">마지막 작업 결과</string>
+
+    <string name="auto_apply_on_boot">부팅 시 자동 적용</string>
+    <string name="auto_apply_on_boot_desc">재부팅할 때마다 마지막으로 선택한 프로파일을 한 번 다시 적용합니다. 그 외에는 백그라운드에서 아무것도 실행하지 않습니다.</string>
+
+    <string name="tile_guide_title">빠른 설정 타일</string>
+    <string name="tile_guide_body">상단을 두 번 내리고 연필(편집) 버튼을 눌러 \"전원 프로파일\" 타일을 패널로 끌어 놓으세요. 타일을 누르면 원래 설정과 사용자 절전이 전환됩니다.</string>
+    <string name="tile_add">타일 추가</string>
+    <string name="tile_label">전원 프로파일</string>
+    <string name="tile_no_permission">권한 필요</string>
+    <string name="tile_apply_failed">Galaxy Power Manager: 설정 %1$d개를 변경하지 못했습니다. 앱에서 자세한 내용을 확인하세요.</string>
+
+    <string name="action_enable">켜기</string>
+    <string name="action_restore">복원</string>
+    <string name="result_all_ok">모든 값을 기록하고 검증했습니다</string>
+    <string name="result_some_failed">설정 %2$d개 중 %1$d개 실패</string>
+    <string name="result_verified">기록 후 다시 읽은 값: %1$s</string>
+    <string name="result_disclaimer">검증 완료는 Settings.Global에 저장된 값이 일치한다는 뜻이며, 실제 하드웨어 동작이 바뀌었다는 보장은 아닙니다.</string>
+    <string name="failure_no_permission">실패: WRITE_SECURE_SETTINGS 권한이 없습니다.</string>
+    <string name="failure_security">실패: 시스템이 변경을 거부했습니다 (SecurityException).</string>
+    <string name="failure_write_rejected">실패: 시스템이 기록을 받아들이지 않았습니다.</string>
+    <string name="failure_verify_mismatch">실패: %1$s 값을 기대했지만 %2$s 값이 읽혔습니다. 시스템이 이 값을 덮어쓰고 있을 수 있습니다.</string>
+    <string name="failure_read">실패: 현재 값을 읽을 수 없습니다.</string>
+    <string name="note_already_enabled">이미 켜져 있습니다 (%1$s). 변경 없음.</string>
+    <string name="note_already_original">이미 원래 값입니다 (%1$s).</string>
+    <string name="note_no_backup">이 앱이 변경한 적이 없어 복원할 값이 없습니다 (현재: %1$s).</string>
+    <string name="note_original_equals_enabled">복원했지만 원래 값이 \"켜짐\" 값과 같아서 (%1$s) 켜진 상태로 유지됩니다.</string>
+    <string name="note_deleted">원래 존재하지 않던 설정이므로 다시 삭제했습니다.</string>
+
+    <string name="permission_title">권한</string>
+    <string name="permission_explain">전역 시스템 설정을 변경하려면 android.permission.WRITE_SECURE_SETTINGS 권한이 필요합니다. Android는 앱이 실행 중에 이 권한을 요청하는 것을 허용하지 않으므로 ADB 또는 Shizuku로 한 번 부여해야 합니다. 그 후에는 PC, ADB, Shizuku 없이 동작하며 Root는 필요 없습니다.</string>
+    <string name="recheck_permission">다시 확인</string>
+    <string name="method_a_title">방법 A: PC (ADB)</string>
+    <string name="method_a_steps">1. 설정 > 휴대전화 정보 > 소프트웨어 정보에서 빌드번호를 7번 누릅니다.\n2. 설정 > 개발자 옵션에서 USB 디버깅을 켭니다.\n3. platform-tools가 설치된 PC에 연결하고 USB 디버깅 허용 창을 승인합니다.\n4. PC에서 아래 명령을 실행한 뒤 다시 확인을 누릅니다:</string>
+    <string name="copy_command">명령어 복사</string>
+    <string name="open_developer_options">개발자 옵션</string>
+    <string name="method_a_verify">PC에서 값 확인:</string>
+    <string name="method_b_title">방법 B: Shizuku (Shizuku 설정 후 PC 불필요)</string>
+    <string name="method_b_desc">Android 11 이상에서는 무선 디버깅으로 Shizuku를 시작할 수 있습니다. 이 앱은 Shizuku를 자기 자신에게 WRITE_SECURE_SETTINGS를 부여하는 고정 명령 하나에만 사용합니다. 부여 후에는 Shizuku를 종료하거나 삭제해도 됩니다.</string>
+    <string name="shizuku_state">Shizuku: %1$s</string>
+    <string name="shizuku_not_installed">설치되지 않음</string>
+    <string name="shizuku_not_running">설치됨, 실행 중 아님</string>
+    <string name="shizuku_unsupported">버전이 너무 낮음 (v11 이상 필요)</string>
+    <string name="shizuku_permission_required">실행 중, 권한 필요</string>
+    <string name="shizuku_permission_denied">권한 거부됨</string>
+    <string name="shizuku_ready">준비됨</string>
+    <string name="shizuku_get">Shizuku 받기</string>
+    <string name="shizuku_update">Shizuku 업데이트</string>
+    <string name="shizuku_open">Shizuku 열기</string>
+    <string name="shizuku_request">Shizuku 접근 허용</string>
+    <string name="shizuku_grant">Shizuku로 권한 부여</string>
+    <string name="shizuku_start_hint">Shizuku를 열고 \"무선 디버깅으로 시작\"을 눌러 실행한 뒤(최초 1회 페어링) 돌아오세요.</string>
+    <string name="shizuku_denied_hint">접근이 영구 거부되었습니다. Shizuku > 승인된 앱에서 Galaxy Power Manager를 허용하세요.</string>
+    <string name="shizuku_msg_perm_granted">Shizuku 접근 허용됨</string>
+    <string name="shizuku_msg_perm_denied">Shizuku 접근 거부됨</string>
+    <string name="shizuku_msg_granted">WRITE_SECURE_SETTINGS 권한을 부여했습니다. 이제 Shizuku는 필요 없습니다.</string>
+    <string name="shizuku_msg_failed">Shizuku로 권한 부여 실패</string>
+    <string name="shizuku_failed_hint">Shizuku가 shell/root 권한 없이 실행 중이거나 펌웨어가 pm grant를 막는 경우, PC에서 방법 A를 사용하세요.</string>
+    <string name="method_c_title">방법 C: 앱 내 무선 ADB (미구현)</string>
+    <string name="method_c_desc">앱이 직접 무선 디버깅으로 권한을 부여하려면 ADB 페어링(SPAKE2) 및 TLS 프로토콜을 앱 안에 구현해야 합니다. 앱을 가볍게 유지하기 위해 구현하지 않았습니다. 이미 휴대전화에서 이 기능을 제공하는 Shizuku(방법 B) 또는 PC(방법 A)를 사용하세요.</string>
+    <string name="troubleshooting_title">문제 해결</string>
+    <string name="troubleshooting_body">• 삼성 기기에서 \"pm grant\"가 실패: 설정 > 보안 및 개인정보 보호 > 자동 차단(Auto Blocker)을 끄고(USB 명령 차단) 다시 시도하세요.\n• \"adb: no devices\": 휴대전화의 USB 디버깅 허용 창을 승인하고 데이터 전송이 되는 케이블을 사용하세요.\n• 값이 저절로 되돌아감: One UI 절전 모드를 켜고 끌 때 자체 값을 기록할 수 있습니다. 부팅 시 자동 적용을 쓰거나 다시 적용하세요.\n• 업데이트/재설치 후 권한 사라짐: 앱을 삭제하면 권한도 사라집니다. 다시 부여하세요.\n• 삼성 외 기기: 이 키들이 아무 효과가 없을 수 있습니다.</string>
+
+    <string name="advanced_title">고급</string>
+    <string name="refresh_values">값 새로고침</string>
+    <string name="raw_settings">Raw 설정</string>
+    <string name="label_key">설정 키</string>
+    <string name="label_enabled_value">켰을 때 값</string>
+    <string name="label_current_value">현재 값</string>
+    <string name="label_original_value">원래 값 (백업)</string>
+    <string name="label_state">상태</string>
+    <string name="state_at_original">원래 값</string>
+    <string name="state_modified">이 앱 또는 시스템이 변경함</string>
+    <string name="backup_none">아직 저장 안 됨 (이 앱이 변경한 적 없음)</string>
+    <string name="backup_not_existed">원래 없었음 (%1$s 저장)</string>
+    <string name="backup_value">%1$s (%2$s 저장)</string>
+    <string name="restore_this">이 설정 복원</string>
+    <string name="forget_backup">백업 삭제</string>
+    <string name="device_info">기기 정보</string>
+    <string name="label_model">모델</string>
+    <string name="label_android">Android 버전</string>
+    <string name="label_oneui">One UI 버전</string>
+    <string name="label_build">빌드</string>
+    <string name="label_app_version">앱 버전</string>
+    <string name="not_samsung_warning">삼성 기기가 아닙니다. 관리 대상 키는 삼성 전용이라 효과가 없을 수 있습니다.</string>
+    <string name="debug_log">디버그 로그</string>
+    <string name="log_empty">항목이 없습니다.</string>
+    <string name="clear_log">로그 지우기</string>
+</resources>
