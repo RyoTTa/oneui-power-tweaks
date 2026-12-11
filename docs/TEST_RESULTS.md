@@ -34,7 +34,16 @@
 
 ## 2. Android 빌드 (`./gradlew assembleDebug`, `testDebugUnitTest`)
 
-(PC 빌드 결과로 갱신 예정)
+실행 환경: Windows PC, Android Studio SDK, AGP 9.5.3 / Gradle 9.6.0
+
+| 항목 | 결과 |
+|---|---|
+| `assembleDebug` | 성공. `app-debug.apk` 29,559,822 bytes |
+| `testDebugUnitTest` | 22 / 22 통과 |
+| `lintDebug` | 오류 0, 경고 10 (주로 라이브러리/Gradle 신규 버전 안내) |
+| APK 권한 확인 | INTERNET 권한 없음 |
+
+첫 lint에서 오류 1건(`MainScreen.kt`의 Compose 내부 `context.getString` 사용)이 나와 `stringResource`로 수정 후 빌드, 테스트, lint를 다시 실행해 통과했습니다.
 
 ## 3. 계측 테스트 / 실기기 검증
 
